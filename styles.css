@@ -1,0 +1,115 @@
+
+body{
+
+   background-color: aqua;
+   
+    /* background image set panna  background-image: url(/image/b.avif); */
+   
+    /* background-image: url(/image/b.avif); */
+
+
+    /* /background-repeat is used to don't repeat the image */
+   
+    background-repeat: no-repeat;
+
+
+
+    /*background-position is used to switch the 
+    image position left,right,bottom,top 
+    OR else top right ,top left, bottom right,bottom left nu la fix pannikalam image ah   */
+    
+    background-position:top left;
+    
+    
+
+    /* image scroll akama eruka background-attactment use pannanu */
+   
+    background-attachment:fixed;
+    /* image appidiyae eruku move akathu.....image scroll aka background-attachment:scroll use pannalam */
+
+}
+
+/* .hero{
+    /* this is shorthand  */
+    /* background:url(/image/a.avif) no-repeat center scroll; */
+
+/* }  */
+
+
+h1 {
+                 /*top  right  bootom  left */
+    border-style:dashed double dotted solid;
+    /* dashed border BOX pooda use pannalam */
+    
+}
+
+h2 {
+    border-style: dashed solid double;
+    border-width: 3px 5px;
+    border-color:#ec5555 blue green yellow;
+   
+
+
+   
+
+    /* dotted ah border BOX create panna use pannala */
+}
+
+h3 {
+    border-style:double dashed ;
+    /* double box border CREATE PANNALA   */
+     border-radius: 5px 0px 4px 5px;  
+     /* intha  border-radius use panna box corner ah valai va akalam  */
+}
+
+h4 {
+    border-width: 5px;
+    border-style:groove; 
+     border-radius: 10px 0px 4px 8px;
+}
+
+h5 {
+    border-style:ridge;
+    border-width: 5px;
+    border-color:violet;
+            /*top left, right,bottom right,bottom left */
+    border-radius: 10px 5px 4px 6px;
+    /* intha radius la left corner la eruthu clock wise la value assign akum */
+}
+
+h6 {
+    /* shortcut */
+    /* border-style:outset ; */
+    border: solid medium rgb(189, 14, 233); 
+}
+p { 
+    border-style: double dashed;
+    /* border-style:solid; */
+}
+
+
+
+#dd{
+    
+    color:blueviolet;
+
+    
+
+}
+h4{
+    color:#ec5555;
+}
+h1{
+    color:rgba(8,120,19,0.5)
+    /* a=alpha na opacity (transperance) */
+}
+h5{
+    color: hsla(31,30,52,0.7);
+    /*  a =alpha na opacity*/
+}
+/* color are different types here 
+- exsa decimal=#ffffff; 0 to 9 varai kum eruku 
+                        and a,b,c,d,e,f vaikum varum
+
+-rgb(red,green,blue(colors))-
+ */

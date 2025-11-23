@@ -1,0 +1,187 @@
+/* h1{
+    color: blue;
+    border-style:groove;
+    border-color: rgb(44, 19, 43);
+    border-width: 10px 40px 30px 20px;
+} */
+
+h1{
+                /* margin:top 50px,right 20px,bottom 30px, left 40px 
+                this also  clockwise direction la apply akuthu */
+/* margin:50px 20px 30px 40px;  */
+      border-style:groove;
+                /* margin ku rendu 
+                  value kodutha top bottom, right left nu value aduthukum clockwise tha  */
+  margin-bottom: 90px;
+  margin-top: 30px;
+    margin-right: 50px;
+    margin-left: 40px;
+}
+body{
+    
+    margin:50px;
+}
+/* body ingura parent yevlo pixels yelo value allow pannutho avlotha margin,height,width,border excute akum */
+
+h2{
+    /* margin section */
+    /* inherit kodutha boby tha parent so parent oda value va aduthu kum */
+    margin:inherit;
+    border-style: double;
+    margin:100px 30p 50px 40px;
+    width: 200px;
+    padding:50px;
+    /*  koranjathu 50px erukanunu na min-width, min-height use pannanum*/
+     min-width: 50px;
+     min-height: 50px;
+    
+}
+          /* padding */
+h3{
+    /* padding na border ku ula eruka value */
+    border-style:solid;
+    padding: 50px;
+/* height:100px; */
+        /* intha selector la  elvo element vainthalum intha 
+    height kula tha erukanu nu solrathutha max-height */
+ /* max-height: 1000px; */
+         /* intha element la 50% mayla poga mudiyathu */
+ /* max-width: 80%; */
+   
+    
+}
+
+
+h4{
+   background-color: gray;
+    border-style: double;
+    
+}
+
+/*  (text align )text alignment*/
+p{
+    color:crimson;
+ /* text-align:center; center la start aki varum */
+/* text-align: right; right la oti varum */
+text-align: justify; /*newspaper mathiri space uneven h eruku*/
+
+}
+/* text decoration */
+h4{
+
+    /* text-decoration: line-through; */
+    text-decoration: overline ;
+    text-decoration-thickness: 2px;
+    
+
+}
+a{
+    text-decoration: none;
+}
+
+
+h5{
+    /* yelamay capital la marirum */
+    /* text transform 
+    -uppercase
+    -lowercase
+    /* text shadow
+    - -shadow 
+    */
+   
+    text-transform: uppercase;
+}
+p{
+    /* x,y,z x=right;y=left;z=blur */
+        text-shadow:2px 2px 30px rgb(6, 6, 7);
+    }
+h6{
+    font-family: cursive;
+    line-height: 30px; 
+    /* word space venuna */
+    word-spacing: 30px;
+}
+head, h1,p{
+font-family: 'Courier New', Courier, monospace;
+font-style:italic;
+font-weight: lighter;
+}
+/* table style */
+table ,td {
+
+    border:solid;
+    /* width: 100%; */
+}
+table{
+    /* text-align: center; */
+    width: 100%;
+}
+tr{
+    height:100px;
+    width: 100px;
+}
+thead{
+    text-align: center;
+}
+td:hover{
+    background-color: crimson;
+}
+/* nth-child ()odd OR even nu pothulala antha box color ah therium */
+tr:nth-child(even){
+    background-color: aqua;
+}
+/* div property */
+.content{
+    border-style: double;
+    border-color: blue;
+}
+.content{
+    background-color: hotpink;
+    opacity: 0.5px;
+    border-radius: 20px;
+}
+.content p{
+    background-color:rgb(121, 117, 185) ;
+}
+
+/* contant,.para nu kodutha contant para ku apply akanunu artham */
+
+.content .para{  /* ipdi erutha contant kula eruka para ku apply akanunu meaning*/
+    color:red;
+    background-color: chartreuse  !important;
+}
+/* inline is the 1st prority */
+/* id tha 2nd prority */
+/* class 3rd  prority  */
+#papa{
+    background-color: aquamarine;
+}
+.papa{
+    border-style: double;
+    border-color: black;
+  position: relative; 
+  left: 40px; 
+}
+.par{
+    /* position: fixed; */
+    width: 100px;
+    height: 100px;
+    color: black;
+    background-color: blue;
+    overflow:auto;/* it is used to saw the scrolable word on the overflow*/
+    
+    /* background-image: url(/image/613f2f1f-0fe5-4ecc-a58f-0045153a7bae.webp); */
+}
+img{
+    height: 200px;
+    width: 200px;
+    float:right;
+    
+}
+/* display block na height and width ku yetha mathiri vara vaikirathu
+OR diplay inline yentha change gum illa ma aathe line laiyae vara vaikirathu */
+.gg{
+    display: block;
+    width: 200px;
+    height: 100px;
+}
